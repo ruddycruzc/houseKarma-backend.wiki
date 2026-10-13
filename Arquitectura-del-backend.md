@@ -1,5 +1,3 @@
-# Arquitectura del backend
-
 ## 1. Descripción general
 
 El backend de **HouseKarma** está desarrollado con Java y Spring Boot. Proporciona una API REST para gestionar las operaciones de la aplicación y centraliza la lógica de negocio, el acceso a los datos y la seguridad.
